@@ -1,0 +1,13 @@
+/*RESET RULES*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*HERE BEGINS THE STYLES*/
+p {
+    text-transform: capitalize;
+    color: black;
+    font-size: larger;
+}
